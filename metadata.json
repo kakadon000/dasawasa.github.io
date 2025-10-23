@@ -1,0 +1,5 @@
+{
+  "name": "AI Mockup & Image Studio",
+  "description": "Generate product mockups with your logo, create new images from text prompts, and edit existing images with AI using Gemini.",
+  "requestFramePermissions": []
+}
